@@ -21,7 +21,7 @@
       <h3>MicRouter</h3>
       <p>Use keyboard shortcuts to route one microphone to different apps on your Mac.</p>
       <p><kbd>macOS</kbd> <kbd>Open source</kbd></p>
-      <a href="https://github.com/xdevaja/MicRouter">GitHub</a> · <a href="https://github.com/xdevaja/MicRouter/releases/tag/v1.6.0">Download 1.6.0</a>
+      <a href="https://github.com/xdevaja/MicRouter">GitHub</a> · <a href="https://github.com/xdevaja/MicRouter/releases/tag/v1.6.1">Download 1.6.1</a>
     </td>
   </tr>
 </table>

@@ -7,7 +7,7 @@
       <h3>Hanasou!</h3>
       <p>Translate speech and text right from your Mac’s menu bar. Read Japanese in romaji as you talk.</p>
       <p><kbd>macOS</kbd> <kbd>Open source</kbd></p>
-      <a href="https://github.com/xdevaja/Hanasou">GitHub</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0-beta.1">Try Beta 1</a>
+      <a href="https://github.com/xdevaja/Hanasou">GitHub</a> · <a href="https://github.com/xdevaja/Hanasou/releases/tag/v1.0.0">Download 1.0.0</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://refaja.com/"><img src="assets/refaja.png" width="100" alt="RefAja"></a>
